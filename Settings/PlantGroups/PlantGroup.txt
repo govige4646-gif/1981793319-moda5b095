@@ -1,0 +1,8 @@
+Group	Area	Name
+所属组	所属区域	植物名
+Normal	Plant	TreeGinkgo_Big
+Normal	DisciplePlant	Tree_HuoLingGen
+Normal	DisciplePlant	Tree_JinLingGen
+Normal	DisciplePlant	Tree_MuLingGen
+Normal	DisciplePlant	Tree_ShuiLingGen
+Normal	DisciplePlant	Tree_TuLingGen
